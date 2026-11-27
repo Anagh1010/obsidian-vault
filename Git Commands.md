@@ -43,6 +43,11 @@ you can set branch name as :-
 git branch -M {branch_name}
 ```
 
+To update an existing remote URL.
+```
+git remote set-url origin https://github.com/your-username/your-repository.git
+```
+
 
 -> each commit has some info associated with it
 - ID
